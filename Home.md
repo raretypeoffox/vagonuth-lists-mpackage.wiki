@@ -1,4 +1,4 @@
-Welcome to the vagonuth-lists-mpackage wiki!
+Welcome to the Vagonuth Inventory Management package wiki!
 
 Install by typing the following command in the Mudlet command line:
 
