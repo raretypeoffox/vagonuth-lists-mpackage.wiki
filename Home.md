@@ -12,4 +12,6 @@ If you'd quickly like to get all your alts info into the package, login to each 
 
 Additionally, if you have any lockers, look in them once to record those items in the package.
 
+Once you have manually done this process once, the package will automatically update itself as you play (updating your inventory after 15 mins in the background). If you ever make a lot of changes to your inventory (eg swapping gear), it's recommended to manually run `iupdate` again on that alt to update your inventory list.
+
 For a full list of commands available in the package, type: `ihelp`
